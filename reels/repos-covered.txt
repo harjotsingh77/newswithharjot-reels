@@ -13,3 +13,4 @@ zhouxiaoka/autoclip
 cathrynlavery/diagram-design
 jingyaogong/minimind
 jub0t/Concat
+google-gemini/demolab
