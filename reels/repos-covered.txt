@@ -17,3 +17,4 @@ google-gemini/demolab
 clipy-recorder/clipy
 google-labs-code/stitch-skills
 microsoft/markitdown
+Nutlope/hallmark
