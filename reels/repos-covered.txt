@@ -18,3 +18,4 @@ clipy-recorder/clipy
 google-labs-code/stitch-skills
 microsoft/markitdown
 Nutlope/hallmark
+wrong-nebula/forma
