@@ -19,3 +19,4 @@ google-labs-code/stitch-skills
 microsoft/markitdown
 Nutlope/hallmark
 wrong-nebula/forma
+Niko1221/Strata
