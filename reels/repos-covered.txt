@@ -22,3 +22,4 @@ wrong-nebula/forma
 Niko1221/Strata
 HKUDS/Game-Anything
 tt-a1i/archify
+stablyai/orca
