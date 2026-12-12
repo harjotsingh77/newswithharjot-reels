@@ -25,3 +25,4 @@ tt-a1i/archify
 stablyai/orca
 hindsightai/hindsight
 langbot-app/LangBot
+cloudflare/security-audit-skill
