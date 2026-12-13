@@ -26,3 +26,4 @@ stablyai/orca
 hindsightai/hindsight
 langbot-app/LangBot
 cloudflare/security-audit-skill
+ACE-Music/ACE-Music-V1-Flash
