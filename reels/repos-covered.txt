@@ -31,3 +31,4 @@ heygen-com/hyperframes
 walidboulanouar/freefall
 nexu-io/opentv
 yikart/AiToEarn
+Leonxlnx/cinetic
