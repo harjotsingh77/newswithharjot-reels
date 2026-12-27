@@ -37,3 +37,4 @@ kalil0321/reverse-api-engineer
 nextlevelbuilder/ui-ux-pro-max-skill
 Thysrael/Horizon
 yetone/alma
+0x0funky/agent-sprite-forge
