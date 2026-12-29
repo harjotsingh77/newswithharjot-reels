@@ -39,3 +39,4 @@ Thysrael/Horizon
 yetone/alma
 0x0funky/agent-sprite-forge
 dkaraush/tinyasr
+fournarin/claymation
